@@ -5,7 +5,7 @@ Email: [hhilbig@ucdavis.edu](mailto:hhilbig@ucdavis.edu)
 
 ### GERDA
 
-The German Election Database, with Vincent Heddesheimer, Andreas Wiedemann, and Florian Sichart. It includes election results for federal, state, county, European Parliament, mayoral, and municipal elections. Coverage begins in 1953 and runs through 2025, depending on the election level.
+The German Election Database, with Vincent Heddesheimer, Andreas Wiedemann, and Florian Sichart. It includes election results for federal, state, county, European Parliament, mayoral, and municipal elections. Coverage begins in 1945 and runs through 2026, depending on the election level.
 
 * [Main repository](https://github.com/awiedem/german_election_data)
 * [R package](https://github.com/hhilbig/gerda)
